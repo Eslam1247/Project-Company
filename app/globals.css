@@ -1,0 +1,7 @@
+@import './fonts.css';
+@import '../design-system/tokens.css';
+@import './theme.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
